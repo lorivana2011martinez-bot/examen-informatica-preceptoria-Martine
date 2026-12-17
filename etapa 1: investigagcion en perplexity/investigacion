@@ -1,0 +1,124 @@
+https://www.perplexity.ai/session/637f4bef-3bb7-4ad1-a160-5366de782b35
+
+# Caso: ingreso a 1.º año, acompañar para no perder estudiantes
+
+*(Escuela, curso y estudiantes ficticios.)*
+
+Sos preceptor/a de **1.º año B**, turno mañana, de la Escuela Secundaria "Tres Fronteras". El curso tiene **32 estudiantes**, que llegaron este año desde distintas escuelas primarias.
+
+A mitad del ciclo lectivo, notás que varios estudiantes tienen dificultades para adaptarse y que **3 de ellos acumulan 8 o más ausencias consecutivas** en el último mes. La dirección te pide un **dossier** para la reunión del equipo docente: una investigación, un informe y una presentación, con una recomendación de acciones de acompañamiento para sostener las trayectorias escolares.
+
+Como preceptor/a, sos quien está más cerca de los estudiantes en el día a día y quien suele detectar primero las señales de alerta.
+
+> Todo es **ficticio**. Los datos están en `datos_base.md`.# Datos base del caso (ficticios)
+
+## El curso
+- Curso: 1.º año B, turno mañana
+- Estudiantes: **32**
+- Estudiantes con 8 o más ausencias consecutivas en el último mes: **3**
+
+## Encuesta anónima interna (32 respuestas)
+
+**Pregunta 1: ¿Cómo te sentís en la escuela secundaria?**
+| Respuesta | Estudiantes | Porcentaje |
+|---|---|---|
+| Muy bien | 10 | 31 % |
+| Bien | 12 | 38 % |
+| Regular | 7 | 22 % |
+| Mal | 3 | 9 % |
+
+**Pregunta 2: ¿Qué es lo que más te cuesta?**
+| Respuesta | Estudiantes | Porcentaje |
+|---|---|---|
+| Organizarme con tantas materias | 13 | 41 % |
+| Entender las clases | 7 | 22 % |
+| Hacer amigos e integrarme | 6 | 19 % |
+| Llegar a horario o el traslado | 4 | 13 % |
+| Nada en particular | 2 | 6 % |
+
+**Pregunta 3: Si tenés un problema en la escuela, ¿a quién recurrís?**
+| Respuesta | Estudiantes | Porcentaje |
+|---|---|---|
+| A mis compañeros | 14 | 44 % |
+| Al preceptor/a | 8 | 25 % |
+| A un docente | 5 | 16 % |
+| A nadie | 5 | 16 % |
+
+## Cómo usar estos datos
+Usalos tal cual. Los porcentajes están redondeados y pueden no sumar exactamente 100 %.# Consigna – Ingreso a 1.º año
+
+**Pregunta del caso:** ¿Qué acciones de acompañamiento puede impulsar la preceptoría para sostener las trayectorias escolares de los estudiantes de 1.º año y prevenir el abandono?
+
+## Perplexity: 3 búsquedas
+1. Marco normativo de la obligatoriedad del nivel secundario y del acompañamiento de las trayectorias escolares, y rol del preceptor (puntos de partida: Ley 26.206 y Ley 26.061; verificalos y buscá también la normativa de Misiones).
+2. Ingreso y adaptación a 1.º año: factores de riesgo de abandono y señales de alerta.
+3. Estrategias de acompañamiento: tutorías entre pares, talleres de organización del estudio y comunicación con las familias.
+
+## Qué tiene que mostrar tu trabajo
+- **Hallazgo principal 1:** marco normativo y rol del preceptor: qué le corresponde hacer, a quién se deriva y qué dice la normativa.
+- **Hallazgo principal 2 (con gráfico):** qué muestra la encuesta del curso. Elegí el gráfico que mejor lo explique, por ejemplo la Pregunta 2 (qué es lo que más les cuesta), e interpretá el resultado.
+- **Recomendación final:** plan de 3 acciones, cada una con responsable y plazo, y una idea de cómo comunicarlo a las familias.
+
+# Dossier: acompañar el ingreso a 1.º año B
+
+Escuela Secundaria "Tres Fronteras" (caso ficticio). Preceptoría, turno mañana.
+
+## Hallazgo 1: marco normativo y rol del preceptor
+
+**Qué dice la normativa**
+- La Ley de Educación Nacional 26.206 extendió la obligatoriedad escolar hasta el fin del secundario. [documentosboletinoficial.buenosaires.gob](https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-RES-MEDGC-SSCPEE-98-23-ANX.pdf)
+- Su art. 16 responsabiliza al Estado nacional y a las jurisdicciones de garantizar trayectorias escolares continuas y completas en los niveles obligatorios. [cge.entrerios.gov](https://cge.entrerios.gov.ar/wp-content/uploads/2026/08/Docentes-Ausentismo-y-Aprendizajes-Hablemos-de.pdf)
+- La Ley 26.061 (protección integral de niñas, niños y adolescentes) es el marco del derecho a la educación y de la intervención ante vulneraciones. No pude verificar su texto en esta búsqueda, así que se cita por su nombre y no por artículos.
+- El Régimen Académico del Secundario de Misiones se ajusta a la Ley 26.206 en la obligatoriedad del nivel y en la garantía de su cumplimiento. [es.scribd](https://es.scribd.com/document/574094917/Regimen-Academico-Marco-Misiones)
+
+**Qué le corresponde al preceptor**
+- Ante reiteradas inasistencias, el preceptor o el docente acompañante de las trayectorias debe alertar al equipo directivo. Juntos diseñan una primera estrategia de intervención, que incluye una entrevista con la familia. El texto que encontré está cortado después de la entrevista, y la fuente es una copia del documento en Scribd. [es.scribd](https://es.scribd.com/document/574094917/Regimen-Academico-Marco-Misiones)
+- El preceptor registra la asistencia. Eso lo ubica como primer detector de señales de alerta. [abc.gob](https://abc.gob.ar/secretarias/sites/default/files/2024-11/DOCUMENTO%20DE%20APOYO%20N%C2%B07_%20Actualizaci%C3%B3n%20de%20Estados%20Administrativos.pdf)
+- Es orientador de las trayectorias escolares. A través del diálogo cotidiano acompaña, sugiere y ayuda a resolver problemas. [igualdadycalidadcba.gov](https://www.igualdadycalidadcba.gov.ar/SIPEC-CBA/PolCurriculares/IniEspecificas/Documentos/PreceptoresExpEducativas2019.pdf)
+- Hace de nexo entre el equipo de orientación, los docentes y las familias. [boe.mendoza.gov](https://boe.mendoza.gov.ar/publico/verpdf/41f2e3cfe5e76629f4c0ce27d2212f2e0503a14d85/anexo)
+- El acompañamiento de las trayectorias es responsabilidad de toda la institución, no solo de la preceptoría. Las orientaciones de Entre Ríos hablan de corresponsabilidad real, no de delegación. [cge.entrerios.gov](https://cge.entrerios.gov.ar/wp-content/uploads/2026/08/Docentes-Ausentismo-y-Aprendizajes-Hablemos-de.pdf)
+
+**A quién se deriva**
+1. Primero, al equipo directivo, que define la primera estrategia.
+2. Después, al equipo de orientación escolar y a los docentes.
+3. Si hay indicios de vulneración de derechos, se avanza con los organismos de protección de la niñez. Esto se apoya en la Ley 26.061 y debe pasar siempre por la dirección.
+
+## Hallazgo 2: qué muestra la encuesta
+
+**Gráfico recomendado:** barras horizontales de la Pregunta 2, ordenadas de mayor a menor.
+
+| Qué les cuesta | Estudiantes | % |
+|---|---|---|
+| Organizarse con tantas materias | 13 | 41% |
+| Entender las clases | 7 | 22% |
+| Hacer amigos e integrarse | 6 | 19% |
+| Llegar a horario / traslado | 4 | 13% |
+| Nada en particular | 2 | 6% |
+
+**Interpretación**
+- La principal dificultad es organizativa (41%). El salto de una maestra a muchas materias es un problema de método de estudio, no de capacidad.
+- Sumadas, las dificultades de comprensión e integración alcanzan el 41% (13 estudiantes). Un tercio del curso necesita apoyo pedagógico o social.
+- El traslado afecta al 13%. Puede ser un factor de ausentismo en una zona de frontera, aunque la encuesta no lo confirma.
+- En la Pregunta 1, 10 estudiantes (31%) dicen sentirse regular o mal. La cifra coincide con la de las dificultades de comprensión e integración, pero no puedo afirmar que sean las mismas personas, porque la encuesta es anónima.
+- En la Pregunta 3, el 44% recurre a sus compañeros, el 25% al preceptor y el 16% a nadie. Esto justifica usar la tutoría entre pares: los compañeros son el primer canal de ayuda.
+- Esos 5 estudiantes (16%) que no recurren a nadie son un grupo de riesgo silencioso, además de los 3 con 8 o más ausencias consecutivas.
+
+**Señales de alerta**
+- La bibliografía sobre abandono señala como precursores la sobreedad, las inasistencias y la repitencia. [cippec](https://www.cippec.org/wp-content/uploads/2023/12/DT-222-EDU-Metodologia-para-el-desarrollo-de-un-SAT-provincial-12.23.pdf)
+- Otros factores son las dificultades económicas para el transporte y los materiales, y los problemas de convivencia como el acoso. [cippec](https://www.cippec.org/wp-content/uploads/2024/07/DT-228-EDU-Metodologia-para-el-desarrollo-de-un-SAT-provincial-y-la-planificacion-de-su-implementacion.pdf)
+- El bajo rendimiento y la reprobación son señales tempranas. [dialnet.unirioja](https://dialnet.unirioja.es/descarga/articulo/10846185.pdf)
+
+## Recomendación: plan de 3 acciones
+
+| # | Acción | Responsable | Plazo |
+|---|---|---|---|
+| 1 | **Protocolo de búsqueda activa para los 3 estudiantes ausentes.** Se avisa a la dirección, se llama a las familias, se hace la entrevista y se acuerda un plan de reingreso. Si hay una causa social o de derechos, se deriva al equipo de orientación. | Preceptor/a, con dirección y equipo de orientación | Aviso a la dirección en 48 h. Contacto con la familia en 1 semana. Seguimiento semanal. |
+| 2 | **Taller de organización del estudio.** Se trabaja con agenda, cronograma de materias y técnicas de estudio. Se suma tutoría entre pares, en la que estudiantes con buena integración acompañan a quienes tienen dificultades. La evidencia sobre tutorías entre pares es de nivel universitario, así que se adapta al secundario  [dialnet.unirioja](https://dialnet.unirioja.es/descarga/articulo/10846185.pdf). | Preceptor/a y docentes tutores, con orientación escolar | Diseño en 2 semanas. Un encuentro semanal durante 6 semanas al iniciar el nuevo ciclo. |
+| 3 | **Tablero de alerta temprana y repetición de la encuesta.** Se registran semanalmente asistencia, entrega de tareas y notas. Se detecta a quien acumula inasistencias o bajas calificaciones. A los 2 meses se repite la encuesta para medir el cambio. Los sistemas de alerta temprana ayudan a la continuidad  [dialnet.unirioja](https://dialnet.unirioja.es/descarga/articulo/10846185.pdf). | Preceptor/a, con coordinación de curso | Armado en 2 semanas. Revisión quincenal. Nueva encuesta a los 2 meses. |
+
+## Cómo comunicarlo a las familias
+
+- Usar un mensaje cálido y sin culpas. Por ejemplo: "Queremos que su hijo/a siga en la escuela y estamos armando apoyos para el cambio de primaria a secundaria".
+- Combinar tres canales: una reunión de padres para presentar el plan, una nota o mensaje en la libreta o por WhatsApp con un contacto único, y llamados personales a las familias de los 3 estudiantes ausentes.
+- Preguntar a las familias qué obstáculos tienen, como el traslado o los materiales. Un vínculo sólido entre familia y escuela es una estrategia de retención. [cippec](https://www.cippec.org/wp-content/uploads/2023/12/DT-222-EDU-Metodologia-para-el-desarrollo-de-un-SAT-provincial-12.23.pdf)
+- Mantener la confidencialidad de los casos individuales. En las reuniones grupales se presentan solo resultados generales de la encuesta.
